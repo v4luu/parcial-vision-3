@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#1A1A2E">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Examen Vision por Computador"
+        android:textSize="22sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="48dp"/>
+
+    <Button
+        android:id="@+id/btnFaceDetection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Punto 1: Deteccion de Rostro"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="#E94560"/>
+
+    <Button
+        android:id="@+id/btnCoinDetection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Punto 2: Deteccion de Monedas"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:backgroundTint="#0F3460"/>
+
+</LinearLayout>
